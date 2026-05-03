@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title> Everton Fretes </title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      
+      /* Fundo com imagem */
+      background: url('https://images.unsplash.com/photo-1494790108377-b3d2db9f61d1') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+    
+    .overlay {
+      background: rgba(0,0,0,0.5);
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 650px;
+      background: #fff;
+      padding: 20px;
+      margin: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+      color: #333;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 10px;
+      font-size: 30px;
+      color: #6d075ce3;
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 10px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      margin-top: 15px;
+      width: 100%;
+      padding: 10px;
+      background: #7c0a63;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #8e069b;
+    }
+
+    /* Botões de contato personalizados */
+    .contact-btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 15px;
+      border-radius: 10px;
+      text-decoration: none;
+      margin: 10px 0;
+      font-weight: bold;
+      color: #fff;
+      transition: transform 0.3s;
+    }
+
+    .contact-btn:hover {
+      transform: scale(1.1);
+    }
+
+    .whatsapp-btn {
+      background-color: #58078f;
+    }
+
+    .facebook-btn {
+      background-color: #1877f2;
+    }
+
+    /* Estilo para o horário de funcionamento */
+    .horario {
+      background: #560499;
+      color: white;
+      padding: 15px;
+      border-radius: 10px;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      margin-bottom: 15px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .horario i {
+      margin-right: 10px;
+    }
+
+    /* Estilo do botão flutuante */
+    .whatsapp-flutuante {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      font-size: 30px;
+      z-index: 999;
+    }
+
+    /* Estilo do vídeo */
+    .video-container {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="overlay">
+  <div class="container">
+    <h2><i class=""></i> Everton Fretes</h2>
+
+   <!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Vídeo</title>
+</head>
+<body>
+    <h1>Apresentação</h1>
+    <video width="700" height="600" controls>
+        <source src="lv_7591112794586631477_20260329144721.mp4" type="video/mp4">
+        Seu navegador não suporta a tag de vídeo.
+    </video>
+</body>
+</html>
+
+    <!-- Horário de Funcionamento -->
+    <div class="horario">
+      <i class="fa fa-clock"></i> 
+      ⏰ Atendimento: Segunda a Sexta das 17:50 às 19:00 | Sábados e Domingos das 8:00 às 19:00
+    </div>
+
+    <!-- Formulário -->
+    <form id="freteForm">
+      <label><i class="fa fa-user"></i> Nome completo</label>
+      <input type="text" name="nome" required>
+
+      <label><i class="fa fa-phone"></i> Telefone / WhatsApp</label>
+      <input type="text" name="telefone" required>
+
+      <label><i class="fa fa-map"></i> Bairro / Cidade</label>
+      <input type="text" name="bairro_cidade" required>
+
+      <label><i class="fa fa-location-dot"></i> Local de Retirada</label>
+      <input type="text" name="retirada" required>
+
+      <label><i class="fa fa-location-arrow"></i> Local de Entrega</label>
+      <input type="text" name="entrega" required>
+
+      <label><i class="fa fa-truck"></i> Tipo de serviço</label>
+      <select name="servico" required>
+        <option value="">Selecione</option>
+        <option>Frete / Pequena mudança</option>
+        <option>Carreto</option>
+        <option>Retirada de galhos</option>
+        <option>Retirada de móveis usados</option>
+        <option>Guincho para Moto</option>
+        <option>Outros</option>
+      </select>
+
+      <label><i class="fa fa-note-sticky"></i> Descrição</label>
+      <textarea name="descricao" rows="3"></textarea>
+
+      <label><i class="fa fa-users"></i> Precisa de ajudante?</label>
+      <select name="ajudante" required>
+        <option value="">Selecione</option>
+        <option>Sim</option>
+        <option>Não</option>
+      </select>
+
+      <label><i class="fa fa-credit-card"></i> Forma de pagamento</label>
+      <select name="pagamento" required>
+        <option value="">Selecione</option>
+        <option>Dinheiro</option>
+        <option>PIX</option>
+        <option>Cartão de débito</option>
+        <option>Cartão de crédito</option>
+      </select>
+
+      <label><i class="fa fa-calendar"></i> Data desejada</label>
+      <input type="date" name="data">
+
+      <label><i class="fa fa-message"></i> Observações</label>
+      <textarea name="obs" rows="3"></textarea>
+
+      <button type="button" onclick="enviarWhatsApp()">
+        <i class="fa fa-paper-plane"></i> Enviar solicitação
+      </button>
+    </form>
+
+    <!-- Botões de Contato -->
+    <div style="display:grid; gap:10px; margin:15px 0;">
+
+      <!-- WhatsApp -->
+      <a href="https://wa.me/5519992808312?text=Olá! Gostaria de solicitar um frete."
+         target="_blank" class="contact-btn whatsapp-btn">
+        <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp
+      </a>
+
+      <!-- Facebook -->
+      <a href="https://www.facebook.com/share/1KxbvLJgL7/"
+         target="_blank" class="contact-btn facebook-btn">
+        <i class="fa-brands fa-facebook"></i> Visite nosso Facebook
+      </a>
+
+    </div>
+  </div>
+</div>
+
+<!-- Botão WhatsApp Flutuante -->
+<a href="https://wa.me/5519992808312?text=Olá! Gostaria de solicitar um frete." target="_blank" class="whatsapp-flutuante">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script>
+  function enviarWhatsApp() {
+    const nome = document.querySelector('input[name="nome"]').value;
+    const telefone = document.querySelector('input[name="telefone"]').value;
+    const bairro_cidade = document.querySelector('input[name="bairro_cidade"]').value;
+    const retirada = document.querySelector('input[name
